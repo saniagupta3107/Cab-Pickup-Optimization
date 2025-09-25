@@ -89,5 +89,5 @@ Why HDBSCAN?
 
 ---
 
-✨ **In short:**  
+ **In Short:**  
 This project combines **k-means for macro-zones** + **HDBSCAN for fine-tuned micro-clusters**, tailored for both **startups with small fleets** and **giants like Uber**.  
